@@ -8,24 +8,33 @@ Architectural invention and high-craft frontend skill for AI coding agents. Stop
 
 ---
 
-## Live Output Proof
+## Live Output Proof (5 One-Shot Prompts, Flash Tier)
 
-Generated from a single brief (*"small-batch nocturnal perfumery in Kyoto and Marseille"*) using a **Flash-tier model** guided by `rareform`:
+Every example below was built in a single pass with `rareform` using a Flash-tier model (`0` critical findings on `scripts/check.mjs`, `0` browser runtime errors):
 
-![Rareform showcase grid: hero darkroom entry, rotating brass aperture dial, scroll-scrubbed copper alembic, and hover-peek harvest ledger](.github/assets/showcase-grid.jpg)
+![Four distinct first frames built with rareform: nocturnal perfumery, sunlit terracotta courtyard, Berlin vinyl archive, and React Three.js orbital observatory](.github/assets/showcase-worlds.jpg)
 
-![Rareform dual-timezone Kyoto and Marseille timeline alongside 390px mobile responsive layout](.github/assets/timeline-and-mobile.jpg)
+| Domain Prompt | Architecture & Stack | Visual & Interactive Shift |
+|---|---|---|
+| **Vespera Botanica** *(Nocturnal Perfumery)* | Static HTML + GSAP `ScrollTrigger` / `MotionPath` / Lenis | Obsidian darkroom entry (`#0c0809`) inverting to warm rag paper (`#efe6d5`), rotatable 72-tick brass aperture dial, scroll-driven copper alembic |
+| **Barro Luz** *(Oaxaca Architectural Ceramics)* | Static HTML + Canvas/JS + GSAP | Midday terracotta light wash, arched cobalt tile study, interactive courtyard solar dial (`12:40`) casting live celosía wall shadows |
+| **Klangwerk 94** *(Berlin/Detroit Vinyl Pressings)* | Static HTML + `Big Shoulders Display` + GSAP + Web Audio | Brutalist vertical index rail, macro lathe grooves, `1:20` sound-system elevation with interactive `27.8 Hz` excursion fader (muted by default) |
+| **Kessler Telemetry** *(Orbital Debris Observatory)* | React + Vite + Tailwind + `motion/react` + Three.js | Lit 3D planetary horizon & starfield glint overlay, optical Cassegrain ray-path chapter, zero-re-render telemetry HUD |
+| **Sinefold** *(Browser Spatial FM Synthesizer)* | Static HTML + Canvas + Web Audio + GSAP | Playable polar azimuth stage, live 4-operator harmonic node graph, 16-step pitch/azimuth sequencer, muted-first transport dock |
 
-What changed compared to standard AI output:
-* **Unseen structural skeleton:** Left night-hours spine, rotatable 72-tick SVG optical dial (`1:1` pointer drag + release inertia), scroll-inverted paper polarity (`#0c0809` to `#efe6d5`), and `MotionPathPlugin` condensate trace.
-* **Typography & chromatic restraint:** Contrasting `Instrument Serif` + `Familjen Grotesk` over seamless edge-masked engravings instead of dual-serif defaults inside `#1d2030` bordered cards.
-* **Touch & accessibility parity:** Clean translation to `390×844` mobile, keyboard `Tab` arrow controls, `prefers-reduced-motion`, and zero critical findings on `check.mjs`.
+### Domain-Native Instruments & Responsive Translation
+
+Instead of decorative SVG illustrations or grey bordered feature cards, `rareform` drives real interactive proof paired with intentional desktop-to-mobile structure:
+
+![Interactive physics and scroll polarity shifts: solar sundial wall, copper still alembic trail, sub-bass excursion fader, and 4-operator FM patch synth](.github/assets/showcase-instruments.jpg)
+
+![Dual-timezone harvest track alongside 390px mobile responsive layout](.github/assets/timeline-and-mobile.jpg)
 
 ---
 
 ## Install
 
-Via [skills.sh](https://skills.sh) (works with Claude Code, Cursor, Codex, Gemini CLI, and Antigravity):
+Via [skills.sh](https://skills.sh) (Claude Code, Cursor, Codex, Gemini CLI, Antigravity):
 
 ```bash
 # Install into the current repository
@@ -43,8 +52,6 @@ git clone https://github.com/sujal-b/rareform.git .agents/skills/rareform
 
 ### Usage
 
-Reference `rareform` naturally when prompting:
-
 ```text
 Use the rareform skill to build a website for [brand/product], an original showcase with domain-authentic copy, bespoke interaction choreography, and verified mobile/accessibility parity.
 ```
@@ -53,7 +60,7 @@ Use the rareform skill to build a website for [brand/product], an original showc
 
 ## How It Works
 
-Instead of hardcoding specific layout tricks (which agents blindly mash together), `rareform` forces an architectural reasoning chain backed by an enforceable code gate:
+Instead of hardcoding layout recipes (which agents blindly copy onto unrelated briefs), `rareform` enforces an architectural reasoning pipeline paired with an automated code gate:
 
 ```mermaid
 flowchart LR
@@ -64,21 +71,21 @@ flowchart LR
     E --> F["6. check.mjs + Full-Scroll QA<br/>(4 viewports, subtract bloat)"]
 ```
 
-### Modes & Progressive Disclosure
+### Task Modes & Progressive Loading
 
-Agents load only what the task demands:
+Agents read only the modules needed for the job:
 
 | Mode | Scope | Files Loaded |
 |---|---|---|
-| **Mode A** — Greenfield Site | Full creative loop, asset curation, runtime motion, 4-viewport QA | `SKILL.md` + 2 core refs + 1 runtime ref |
-| **Mode B** — Elevate Existing App | Refactor generic shells/cards while preserving routes, data hooks & brand assets | `SKILL.md` + design refs + `check.mjs` |
-| **Mode C** — Hero / Audit | Scoped component craft or deterministic pre-flight review | Target ref + `check.mjs` |
+| **Mode A** — Greenfield Site | Creative loop, asset curation, runtime motion, 4-viewport QA | `SKILL.md` + 2 design refs + 1 runtime ref |
+| **Mode B** — Elevate Existing App | Refactor generic UI shells while keeping routes, state & brand assets intact | `SKILL.md` + design refs + `check.mjs` |
+| **Mode C** — Hero / Audit | Scoped component craft or deterministic review | Target ref + `check.mjs` |
 
 ---
 
 ## Deterministic Pre-Flight (`scripts/check.mjs`)
 
-Zero-dependency Node `18+` scanner covering static HTML, CSS, inline `<style>`, React/Next/Vite JSX/TSX, Astro/Svelte/Vue, and Tailwind CSS:
+Zero-dependency Node `18+` scanner supporting static HTML, CSS, inline `<style>`, React/Next/Vite JSX/TSX, Astro/Svelte/Vue, and Tailwind CSS:
 
 ```bash
 node scripts/check.mjs <project-dir>
@@ -86,7 +93,7 @@ node scripts/check.mjs <project-dir>
 
 | Category | Enforced Checks |
 |---|---|
-| **Disguised Slop Tells** | Text-only entry frame (`hero-no-focal-artefact`), SaaS `.chip`/pill badges (`pill-badge-trope`), stacked `01–03` step lists (`numbered-steps-trope`), zero-choreography multi-section pages (`static-no-choreography`), symmetric 3-col grids (`grid-cols-3`, `repeat(3, ...)`), `marquee` |
+| **Disguised Slop Tells** | Text-only opening block (`hero-no-focal-artefact`), SaaS pill badges (`pill-badge-trope`), stacked `01–03` step lists (`numbered-steps-trope`), static multi-section pages (`static-no-choreography`), symmetric 3-col grids (`grid-cols-3`, `repeat(3, ...)`), `marquee` |
 | **Engineering & A11y** | Missing `<main>`, `<h1>`, `lang`, viewport zoom locks, skip anchor, `<img>` `alt`/`width`/`height`, `:focus-visible`, `prefers-reduced-motion` / `MotionConfig`, unmuted `autoplay` media, clickable `<div>`/`<span>`, `overflow-x: hidden` breaking `position: sticky`, hero `opacity: 0` LCP risk |
 | **Polish & Copy** | `transition: all`, unguarded `100vh` without `100dvh`, `lorem`/`TODO`, invented metrics (`2,847 teams`), buzzwords (`seamless`, `elevate`, `reimagine`), font/surface-radius ceilings |
 
