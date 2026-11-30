@@ -1,0 +1,42 @@
+:root {
+  --field: #121316;
+  --ink: #f3efe9;
+  --signal: #ff5526;
+}
+.shell {
+  display: grid;
+  grid-template-columns: clamp(56px, 9vw, 140px) minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--field);
+  color: var(--ink);
+  font-family: "Inter Tight", sans-serif;
+}
+.rail-nav {
+  font-family: "IBM Plex Mono", monospace;
+}
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus-visible,
+a:focus-visible {
+  left: 16px;
+  top: 16px;
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+.plane-type {
+  position: relative;
+  z-index: 10;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.plane-subject {
+  position: relative;
+  z-index: 20;
+}
+@media (prefers-reduced-motion: reduce) {
+  .plane-type {
+    transition: none;
+  }
+}

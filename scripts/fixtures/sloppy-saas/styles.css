@@ -1,0 +1,12 @@
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #3b0764, #db2777);
+}
+h1 {
+  background-clip: text;
+  transition: all 0.3s ease;
+}
+.badge {
+  backdrop-filter: blur(12px);
+  animation: pulse 2s infinite;
+}

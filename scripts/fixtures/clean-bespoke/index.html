@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aero Telemetry — Acoustic Conduit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-stage">Skip to main stage</a>
+  <div class="shell">
+    <nav class="rail-nav" aria-label="Primary index">
+      <span>AER-04</span>
+      <a href="#conduit">Conduit</a>
+      <a href="#star-map">Star Map</a>
+      <a href="#specs">Specs</a>
+    </nav>
+    <main id="main-stage">
+      <section id="conduit" class="star-stage">
+        <svg class="star-ribs" viewBox="0 0 1200 300" role="img" aria-label="Acoustic input curving into telemetry">
+          <path id="signal-curve" d="M 0,180 C 260,40 420,250 700,140" fill="none" />
+          <text><textPath href="#signal-curve" startOffset="6%">Acoustic turbine telemetry</textPath></text>
+        </svg>
+        <h1 class="plane-type">Turbine wake mapped in flight.</h1>
+        <img class="plane-subject" src="./assets/rotor.webp" width="960" height="720" alt="Carbon rotor hub cut-away">
+      </section>
+    </main>
+  </div>
+</body>
+</html>
